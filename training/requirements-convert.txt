@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+huggingface_hub
+
+# mlc-llm itself is NOT listed here — it ships as platform-specific nightly
+# wheels from MLC's own package index, not a plain PyPI release. Install it
+# separately per https://llm.mlc.ai/docs/install/mlc_llm.html, e.g.:
+#   pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly mlc-ai-nightly

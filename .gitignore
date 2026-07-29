@@ -1,0 +1,15 @@
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+.DS_Store
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# generated training data / model artifacts (large, reproducible from scripts)
+training/data/*.jsonl
+training/merged_model/
+training/mlc_model/
+training/scripts/outputs/
